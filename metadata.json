@@ -1,0 +1,6 @@
+{
+  "name": "LokaKata — Studio Logbook & Parafrase",
+  "description": "Aplikasi penulisan logbook harian untuk memperpanjang kalimat, membuat variasi gaya bahasa, memparafrase catatan, dan menyimpan arsip harian yang mudah dicari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

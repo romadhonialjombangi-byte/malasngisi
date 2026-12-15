@@ -1,0 +1,72 @@
+[
+  {
+    "id": "5424f0a7-5615-41b5-9468-e04d932f5722",
+    "date": "2026-12-12",
+    "time": "09:30",
+    "partnerName": "PT Telkom Indonesia",
+    "category": "Pengembangan",
+    "mode": "extend",
+    "tone": "magang",
+    "originalText": "perbaiki bug validasi form login dan cek ulang respon api",
+    "finalText": "Melakukan penelusuran dan perbaikan pada logika validasi formulir masuk aplikasi internal PT Telkom Indonesia untuk mencegah kesalahan pengiriman data kosong, sekaligus menguji kembali respons endpoint API autentikasi guna memastikan stabilitas alur masuk.",
+    "variations": [
+      "Menyelesaikan perbaikan bug pada mekanisme validasi formulir login untuk sistem di PT Telkom Indonesia dan memverifikasi kesesuaian status respons API.",
+      "Mengidentifikasi akar masalah validasi pada halaman masuk, menerapkan pembaruan aturan input, serta menjalankan pengujian ulang terhadap respons server di lingkungan PT Telkom Indonesia."
+    ],
+    "tags": [
+      "validasi",
+      "login",
+      "api",
+      "telkom"
+    ],
+    "wordCount": 35,
+    "createdAt": "2026-12-12T09:07:54.476Z",
+    "updatedAt": "2026-12-12T09:07:54.476Z"
+  },
+  {
+    "id": "1c2f213c-2de0-4df4-8a25-fb288a784923",
+    "date": "2026-12-12",
+    "time": "13:45",
+    "partnerName": "Dinas Kominfo Daerah",
+    "category": "Rapat",
+    "mode": "variation",
+    "tone": "magang",
+    "originalText": "Mengikuti rapat koordinasi mingguan dengan pembimbing lapangan untuk membahas progres modul pelaporan.",
+    "finalText": "Berpartisipasi aktif dalam sesi koordinasi mingguan bersama pembimbing lapangan di Dinas Kominfo Daerah guna memaparkan capaian pengembangan modul pelaporan serta menyelaraskan prioritas pekerjaan pekan berikutnya.",
+    "variations": [
+      "Menghadiri pertemuan evaluasi mingguan bersama tim Dinas Kominfo Daerah untuk meninjau kemajuan fitur pelaporan dan mencatat masukan perbaikan."
+    ],
+    "tags": [
+      "rapat",
+      "kominfo",
+      "modul pelaporan",
+      "pembimbing"
+    ],
+    "wordCount": 27,
+    "createdAt": "2026-12-12T09:07:54.476Z",
+    "updatedAt": "2026-12-12T09:07:54.476Z"
+  },
+  {
+    "id": "ef4afdc5-004f-4445-b7cc-88fa4a0d770f",
+    "date": "2026-12-11",
+    "time": "16:10",
+    "partnerName": "CV Karya Digital Nusantara",
+    "category": "Riset",
+    "mode": "variation",
+    "tone": "profesional",
+    "originalText": "baca literatur struktur indeks pencarian teks cepat dan rangkum hasilnya",
+    "finalText": "Mengkaji literatur teknis mengenai strategi pengindeksan pencarian teks secara efisien serta menyusun ringkasan komparatif sebagai dasar perancangan fitur pencarian arsip harian untuk CV Karya Digital Nusantara.",
+    "variations": [
+      "Melaksanakan studi pustaka terkait optimasi pencarian berbasis kata kunci dan mendokumentasikan poin implementasi yang relevan bagi proyek CV Karya Digital Nusantara."
+    ],
+    "tags": [
+      "riset",
+      "literatur",
+      "pencarian",
+      "arsip"
+    ],
+    "wordCount": 26,
+    "createdAt": "2026-12-12T09:07:54.476Z",
+    "updatedAt": "2026-12-12T09:07:54.476Z"
+  }
+]
